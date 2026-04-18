@@ -336,7 +336,8 @@
       "refreshing": "Refreshing...",
       "saving": "Saving...",
       "saved": "Saved!",
-      "saveProfile": "Save Profile"
+      "saveProfile": "Save Profile",
+      "emailInvalid": "Please enter a valid email address"
     },
     "notifications": {
       "title": "Alert Notifications",
@@ -1767,7 +1768,7 @@
     "cardRequestAction": "Request Card",
     "cardRequestRequested": "Requested",
     "cardRequestRetry": "Retry",
-    "cardRequestSending": "Sending\u2026",
+    "cardRequestSending": "Sending…",
     "reminderTitle": "Orbital maintenance due",
     "reminderDismiss": "Dismiss",
     "standaloneTitle": "New Orbit Mission",
@@ -3242,12 +3243,12 @@
     "switchTo": "Switch to",
     "demo": "Demo",
     "connectionLost": "Connection lost",
-    "restarting": "Restarting\u2026",
-    "restartedWaiting": "Restarted, waiting for connection\u2026",
+    "restarting": "Restarting…",
+    "restartedWaiting": "Restarted, waiting for connection…",
     "restartBackendServer": "Restart the backend server",
     "restart": "Restart",
     "reconnected": "Reconnected",
-    "startingUp": "Starting up\u2026",
+    "startingUp": "Starting up…",
     "newVersionAvailable": "A new version is available",
     "reload": "Reload",
     "sidebar": {

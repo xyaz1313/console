@@ -326,7 +326,8 @@
       "refreshing": "Refreshing...",
       "saving": "Saving...",
       "saved": "Saved!",
-      "saveProfile": "Save Profile"
+      "saveProfile": "Save Profile",
+      "emailInvalid": "有効なメールアドレスを入力してください"
     },
     "notifications": {
       "title": "Alert Notifications",

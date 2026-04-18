@@ -326,7 +326,8 @@
       "refreshing": "Refreshing...",
       "saving": "Saving...",
       "saved": "Saved!",
-      "saveProfile": "Save Profile"
+      "saveProfile": "Save Profile",
+      "emailInvalid": "कृपया एक वैध ईमेल पता दर्ज करें"
     },
     "notifications": {
       "title": "Alert Notifications",

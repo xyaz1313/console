@@ -326,7 +326,8 @@
       "refreshing": "Refreshing...",
       "saving": "Saving...",
       "saved": "Saved!",
-      "saveProfile": "Save Profile"
+      "saveProfile": "Save Profile",
+      "emailInvalid": "请输入有效的邮箱地址"
     },
     "notifications": {
       "title": "Alert Notifications",

@@ -32,6 +32,13 @@ export function ProfileSection({ initialEmail, initialSlackId, refreshUser, isLo
   }, [])
 
   const handleSaveProfile = async () => {
+    // Client-side email validation (Save button is not in a <form>, so HTML5 validation never triggers)
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+    if (email && !emailRegex.test(email)) {
+      setError(t('settings.profile.emailInvalid'))
+      return
+    }
+
     setIsSaving(true)
     setError(null)
     try {

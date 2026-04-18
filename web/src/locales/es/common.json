@@ -326,7 +326,8 @@
       "refreshing": "Refreshing...",
       "saving": "Saving...",
       "saved": "Saved!",
-      "saveProfile": "Save Profile"
+      "saveProfile": "Save Profile",
+      "emailInvalid": "Por favor, introduce una dirección de correo electrónico válida"
     },
     "notifications": {
       "title": "Alert Notifications",
